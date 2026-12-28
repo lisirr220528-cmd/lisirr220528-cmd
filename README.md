@@ -2,7 +2,7 @@
 
 # Hi, I'm Yanhong Li 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Building+LedgerTalk+%E2%80%94+AI+bookkeeping+for+students;CS+undergrad+%7C+Ningbo%2C+China;Python+%C2%B7+JavaScript+%C2%B7+HTML%2FCSS+%C2%B7+AI+Agents)](https://xinyiyh.xyz)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Building+LedgerTalk+%E2%80%94+AI+bookkeeping+for+students;CS+undergrad+%7C+Remote;Python+%C2%B7+JavaScript+%C2%B7+HTML%2FCSS+%C2%B7+AI+Agents)](https://xinyiyh.xyz)
 
 **Building [LedgerTalk](https://xinyiyh.xyz) — an AI bookkeeping assistant for students.**
 
@@ -16,11 +16,11 @@
 
 ## 🧭 About
 
-I'm a computer science undergraduate based in **Ningbo, China**. I build small, useful web products — and right now I'm focused on **LedgerTalk**, an AI bookkeeping assistant that helps students keep their books in plain language. LedgerTalk was built for **Merry Shipmas 2026** and runs as a **Fetch.ai agent**, so you can hire it on Agentverse and chat with it in plain Chinese.
+I'm a computer science undergraduate based in **Remote**. I build small, useful web products — and right now I'm focused on **LedgerTalk**, an AI bookkeeping assistant that helps students keep their books in plain language. LedgerTalk was built for **Merry Shipmas 2026** and runs as a **Fetch.ai agent**, so you can hire it on Agentverse and chat with it in plain Chinese.
 
 - 🔭 Currently building: **LedgerTalk** — AI bookkeeping for students
 - 🌱 Interested in: AI agents, fintech for everyday life, and clean web UIs
-- 📍 Ningbo, China
+- 📍 Remote
 - 📫 Reach me at [hi@xinyiyh.xyz](mailto:hi@xinyiyh.xyz)
 
 ## 🛠️ Tech Stack
